@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.2/BandNav-v1.0.2.apk",
-  "notes": "Fix tampilan Huawei Band 10 dengan mode Kotak 5x4 bebas spasi mepet."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.1/BandNav-v1.0.1.apk",
+  "notes": "Posisi tengah mode Kompak, preset khusus Band 11 Pro, mode Kotak 5x4 untuk Band 10, dan ETA ringkas di judul."
 }
