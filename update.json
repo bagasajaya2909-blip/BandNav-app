@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.3/BandNav-v1.0.3.apk",
-  "notes": "Pemisahan fitur Gratis & Pro makin jelas, tombol Beli Pro Otomatis ke Lynk.id, dan kartu pembaruan lebih rapi.",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.4/BandNav-v1.0.4.apk",
+  "notes": "Perbaikan deteksi ikon belok kiri/kanan Google Maps agar tidak salah terbaca Putar Balik.",
   "changelog": [
+    "Fix bug panah belok kiri/kanan yang kadang terbaca Putar Balik dari ikon Maps.",
     "Fitur Pro makin lengkap: panah blok, getar 2x Mode Motor, ETA di judul, dan layar mati.",
     "Tombol Beli Pro Otomatis langsung ke Lynk.id tanpa tunggu balasan WA.",
-    "Panah di Huawei Band 6 sampai 10 di tengah, tidak mepet kiri.",
-    "Kartu catatan versi tampil lebih jelas dan mudah dibaca."
+    "Panah di Huawei Band 6 sampai 10 di tengah, tidak mepet kiri."
   ]
 }
