@@ -2,5 +2,12 @@
   "versionCode": 2,
   "versionName": "1.0.1",
   "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.1/BandNav-v1.0.1.apk",
-  "notes": "Posisi tengah mode Kompak, preset khusus Band 11 Pro, mode Kotak 5x4 untuk Band 10, dan ETA ringkas di judul."
+  "notes": "Posisi tengah mode Kompak, preset khusus Band 11 Pro, mode Kotak 5x4 untuk Band 10, dan ETA ringkas di judul.",
+  "changelog": [
+    "Mode Kotak 5x4 khusus Huawei Band 10 (bebas spasi mepet kiri)",
+    "Preset khusus Huawei Band 11 Pro & posisi tengah mode Kompak",
+    "ETA ringkas tampil di judul agar nama jalan tetap 1 baris",
+    "Catatan perubahan (changelog) tampil langsung di kartu pembaruan",
+    "Info bayar ShopeePay/GoPay/DANA & Kode HP otomatis saat klik Upgrade/Update WA"
+  ]
 }
