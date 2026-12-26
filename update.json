@@ -1,12 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.2/BandNav-v1.0.2.apk",
-  "notes": "Panah jam lebih rapi, Band 11 Pro punya pilihan sendiri, dan catatan versi lebih mudah dibaca.",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.3/BandNav-v1.0.3.apk",
+  "notes": "Pemisahan fitur Gratis & Pro makin jelas, tombol Beli Pro Otomatis ke Lynk.id, dan kartu pembaruan lebih rapi.",
   "changelog": [
-    "Panah di Huawei Band 6 sampai 10 sekarang di tengah, tidak mepet kiri.",
-    "Band 11 Pro punya pilihan sendiri agar panah pas di jam.",
-    "Perkiraan waktu sampai tampil di judul, nama jalan tetap satu baris.",
-    "Catatan versi ini bisa dibaca langsung di aplikasi."
+    "Fitur Pro makin lengkap: panah blok, getar 2x Mode Motor, ETA di judul, dan layar mati.",
+    "Tombol Beli Pro Otomatis langsung ke Lynk.id tanpa tunggu balasan WA.",
+    "Panah di Huawei Band 6 sampai 10 di tengah, tidak mepet kiri.",
+    "Kartu catatan versi tampil lebih jelas dan mudah dibaca."
   ]
 }
