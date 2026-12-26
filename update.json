@@ -1,13 +1,14 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.5/BandNav-v1.0.5.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.5/BandNav-Pro-v1.0.5.apk",
-  "notes": "Unduh dan pasang pembaruan langsung di dalam aplikasi tanpa keluar ke browser, untuk versi Gratis maupun Pro.",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.6/BandNav-v1.0.6.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.6/BandNav-Pro-v1.0.6.apk",
+  "notes": "Panduan izin langkah demi langkah, mode panah ASCII untuk Amazfit & jam lawas, panel bantuan 'Belum muncul di jam?', perbaikan mode layar mati, dan verifikasi ketat pembaruan APK.",
   "changelog": [
-    "Pembaruan aplikasi sekarang bisa diunduh dan dipasang langsung di dalam BandNav tanpa keluar ke browser.",
-    "Fix bug panah belok kiri/kanan yang kadang terbaca Putar Balik dari ikon Maps.",
-    "Pilihan seri Huawei Band 6-11 Pro tampil jelas di panduan awal agar panah langsung pas.",
-    "Fitur Pro makin lengkap: panah blok, getar 2x Mode Motor, ETA di judul, dan layar mati."
+    "Panduan langkah demi langkah setelan terbatas, akses notifikasi Maps, dan izin notifikasi BandNav.",
+    "Mode panah ASCII murni (< > ^ / \\ = |) bebas tanda tanya untuk Amazfit GTR/Bip & jam lawas.",
+    "Panel panduan 'Belum muncul di jam?' di Home + tombol 1-klik cek Notifikasi Google Maps di HP.",
+    "Mode layar mati mengirim kartu tertahan begitu layar HP dimatikan, dan navigasi tahan putus sementara.",
+    "Pembaruan langsung di dalam aplikasi memverifikasi versi, edisi Gratis/Pro, dan tanda tangan APK."
   ]
 }
