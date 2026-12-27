@@ -1,14 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.6/BandNav-v1.0.6.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.6/BandNav-Pro-v1.0.6.apk",
-  "notes": "Panduan izin langkah demi langkah, mode panah ASCII untuk Amazfit & jam lawas, panel bantuan 'Belum muncul di jam?', perbaikan mode layar mati, dan verifikasi ketat pembaruan APK.",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.7/BandNav-v1.0.7.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.7/BandNav-Pro-v1.0.7.apk",
+  "notes": "Peringatan belok akhir DEPAN (<= 25 m) dengan getar beruntun 1x-4x (default 3x), filter lurus pendek, pilih model jam sekali, dan tutorial izin sesuai merek HP.",
   "changelog": [
-    "Panduan langkah demi langkah setelan terbatas, akses notifikasi Maps, dan izin notifikasi BandNav.",
-    "Mode panah ASCII murni (< > ^ / \\ = |) bebas tanda tanya untuk Amazfit GTR/Bip & jam lawas.",
-    "Panel panduan 'Belum muncul di jam?' di Home + tombol 1-klik cek Notifikasi Google Maps di HP.",
-    "Mode layar mati mengirim kartu tertahan begitu layar HP dimatikan, dan navigasi tahan putus sementara.",
-    "Pembaruan langsung di dalam aplikasi memverifikasi versi, edisi Gratis/Pro, dan tanda tangan APK."
+    "Peringatan belok akhir DEPAN (<= 25 m Normal/Hemat, <= 50 m Tol) dengan getar beruntun 1x-4x (default Pro 3x, jeda ~1 detik) tepat sebelum tikungan.",
+    "Jalan lurus pendek (< 100 m) tidak lagi mengganggu belokan berikutnya; lurus panjang tetap konfirmasi 1x.",
+    "Pilih model jam sekali. BandNav langsung memakai gaya yang cocok, termasuk Teks 1 baris untuk Xiaomi Band 8 Active dan ASCII untuk Band 6-9.",
+    "BandNav membaca merek HP, lalu menampilkan tutorial izin dan baterai sesuai HP itu."
   ]
 }
