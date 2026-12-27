@@ -1,13 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.7/BandNav-v1.0.7.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.7/BandNav-Pro-v1.0.7.apk",
-  "notes": "Peringatan belok akhir DEPAN (<= 25 m) dengan getar beruntun 1x-4x (default 3x), filter lurus pendek, pilih model jam sekali, dan tutorial izin sesuai merek HP.",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.8/BandNav-v1.0.8.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.8/BandNav-Pro-v1.0.8.apk",
+  "notes": "Pilih ulang model jam + pratinjau langsung, mode getar Alarm terus-menerus, gaya Warna Pro, panah runcing Band 11 Pro, Band 10 5x5, dan Mi Band 6 terverifikasi.",
   "changelog": [
-    "Peringatan belok akhir DEPAN (<= 25 m Normal/Hemat, <= 50 m Tol) dengan getar beruntun 1x-4x (default Pro 3x, jeda ~1 detik) tepat sebelum tikungan.",
-    "Jalan lurus pendek (< 100 m) tidak lagi mengganggu belokan berikutnya; lurus panjang tetap konfirmasi 1x.",
-    "Pilih model jam sekali. BandNav langsung memakai gaya yang cocok, termasuk Teks 1 baris untuk Xiaomi Band 8 Active dan ASCII untuk Band 6-9.",
-    "BandNav membaca merek HP, lalu menampilkan tutorial izin dan baterai sesuai HP itu."
+    "Pilih ulang model jam sekali saat buka update dengan pratinjau langsung (Kiri, Kanan, Lurus, DEPAN) agar tampilan jam pasti cocok.",
+    "Mode getar Alarm (terus-menerus tiap ~0,45 detik saat DEPAN sampai belokan selesai, khusus Pro) + opsi 6x.",
+    "Variasi gaya panah Warna (grid biru-kuning-putih) khusus Pro untuk Huawei Band 11, Band 11 Pro, Band 10, dan Watch Fit.",
+    "Panah Huawei Band 11 Pro kini berujung runcing tajam, Band 10 memakai grid simetris 5x5, Band 6-9 memakai chevron ASCII baru, dan Xiaomi Mi Band 6 kini terverifikasi (Mi Blok 4 kolom)."
   ]
 }
