@@ -1,13 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.10/BandNav-v1.0.10.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.10/BandNav-Pro-v1.0.10.apk",
-  "notes": "Fix permanen auto-update, fix musik jeda (Getar HP mati), fitur baru Bar jarak belok (Pro), Tes tunda 5 dtk (kunci HP), rotasi ID Alarm, deteksi Zepp Life, dan Mi Band 9 Active terverifikasi.",
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.11/BandNav-v1.0.11.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.11/BandNav-Pro-v1.0.11.apk",
+  "notes": "Dukungan chip Android 16 (shortCriticalText), pembersih karakter tak terlihat & sinonim arah baru, opsi Hapus otomatis di HP (10-30 dtk), serta preview ASCII ikon Maps di tab Log.",
   "changelog": [
-    "Fix permanen auto-update (Tanda tangan APK tidak cocok) dengan tanda tangan v1+v2 dan pembacaan sertifikat yang lebih kompatibel.",
-    "Fix musik/lagu jeda: matikan Getar HP di Atur agar notifikasi pakai mode hening HP tanpa memotong lagu, sementara jam tetap bergetar.",
-    "Fitur baru Bar jarak belok (Pro): bar progres 5 segmen di bawah panah yang makin penuh saat mendekati belokan.",
-    "Tombol Tes tunda 5 dtk (kunci HP) & panduan 5 langkah di Belum muncul di jam?, rotasi ID di getar Alarm/rapat, deteksi Zepp Life (Mi Band 6), serta Mi Band 9 Active terverifikasi."
+    "Dukungan Android 16 Live Updates (android.shortCriticalText) agar jarak belokan dari chip status bar Google Maps tetap terbaca akurat.",
+    "Pembersih karakter tak terlihat & sinonim arah baru (serong kiri/kanan, balik arah, mengubah rute, serta unit mi/ft/yd) di parser navigasi.",
+    "Opsi baru Hapus otomatis di HP (Mati / 10d / 20d / 30d) di tab Atur agar panel notifikasi HP tetap bersih otomatis.",
+    "Preview ASCII ikon Maps 12x12 di tab Log (ikut tersalin saat Bagikan/Salin log) untuk diagnosa arah jauh lebih cepat."
   ]
 }
