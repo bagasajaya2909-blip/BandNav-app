@@ -1,13 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.11/BandNav-v1.0.11.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.11/BandNav-Pro-v1.0.11.apk",
-  "notes": "Dukungan chip Android 16 (shortCriticalText), pembersih karakter tak terlihat & sinonim arah baru, opsi Hapus otomatis di HP (10-30 dtk), serta preview ASCII ikon Maps di tab Log.",
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.12/BandNav-v1.0.12.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.12/BandNav-Pro-v1.0.12.apk",
+  "notes": "Pratinjau Live Mini-Map (BandNav Ultra) dengan peta jalan asli OpenStreetMap & mode GPS Asli HP, akses 1-klik Saluran WA Info BandNav, Xiaomi Band 8 Pro terverifikasi, dan pratinjau live Bar jarak belok.",
   "changelog": [
-    "Dukungan Android 16 Live Updates (android.shortCriticalText) agar jarak belokan dari chip status bar Google Maps tetap terbaca akurat.",
-    "Pembersih karakter tak terlihat & sinonim arah baru (serong kiri/kanan, balik arah, mengubah rute, serta unit mi/ft/yd) di parser navigasi.",
-    "Opsi baru Hapus otomatis di HP (Mati / 10d / 20d / 30d) di tab Atur agar panel notifikasi HP tetap bersih otomatis.",
-    "Preview ASCII ikon Maps 12x12 di tab Log (ikut tersalin saat Bagikan/Salin log) untuk diagnosa arah jauh lebih cepat."
+    "Pratinjau baru Live Mini-Map (BandNav Ultra) di tab Simulasi: peta jalan gelap OpenStreetMap bergerak & berputar mulus (rute Jakarta & mode GPS Asli HP), pilihan jam Persegi/Bulat & Zoom 16/17.",
+    "Saluran WA Info BandNav kini langsung bisa diikuti dari Home, kartu selesai update, dan menu Pembaruan.",
+    "Katalog jam diperluas: Xiaomi Band 8 Pro terverifikasi, Band 9 / 10, dan Amazfit Bip 5/6/Max & Active.",
+    "Pratinjau layar OLED kini ikut menampilkan Bar jarak belok secara langsung + pondasi lisensi 2-tier Pro & Ultra."
   ]
 }
