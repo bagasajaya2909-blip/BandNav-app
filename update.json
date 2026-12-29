@@ -1,13 +1,15 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.12/BandNav-v1.0.12.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.12/BandNav-Pro-v1.0.12.apk",
-  "notes": "Pratinjau Live Mini-Map (BandNav Ultra) dengan peta jalan asli OpenStreetMap & mode GPS Asli HP, akses 1-klik Saluran WA Info BandNav, Xiaomi Band 8 Pro terverifikasi, dan pratinjau live Bar jarak belok.",
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.13/BandNav-v1.0.13.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.13/BandNav-Pro-v1.0.13.apk",
+  "apkSha256": "de015274490e3a081b81dd1b5a2fb91264615f42fb95c046f09af8f3a9d148bc",
+  "proApkSha256": "977c4d6fe2e820801268d5445e6f23e2a087b94ef10efef3478c16671189bc6f",
+  "notes": "Penyegaran tampilan Material 3 di seluruh layar, pratinjau Live Mini-Map + cache offline lebih rapi, Quick Settings Tile, dukungan Organic Maps & OsmAnd, serta verifikasi SHA-256 auto-update.",
   "changelog": [
-    "Pratinjau baru Live Mini-Map (BandNav Ultra) di tab Simulasi: peta jalan gelap OpenStreetMap bergerak & berputar mulus (rute Jakarta & mode GPS Asli HP), pilihan jam Persegi/Bulat & Zoom 16/17.",
-    "Saluran WA Info BandNav kini langsung bisa diikuti dari Home, kartu selesai update, dan menu Pembaruan.",
-    "Katalog jam diperluas: Xiaomi Band 8 Pro terverifikasi, Band 9 / 10, dan Amazfit Bip 5/6/Max & Active.",
-    "Pratinjau layar OLED kini ikut menampilkan Bar jarak belok secara langsung + pondasi lisensi 2-tier Pro & Ultra."
+    "Penyegaran tampilan Material 3 di seluruh layar (Beranda, Onboarding, Simulasi, Atur, Log) agar lebih lega, rapi, dan mudah dibaca saat berkendara.",
+    "Pratinjau Live Mini-Map (BandNav Ultra) makin rapi dengan pengaturan peta & cache offline terpadu, serta pondasi siap-sambung ke jam Amazfit & Huawei Watch.",
+    "Fitur baru Quick Settings Tile BandNav, indikator kesehatan layanan (DeviceHealth), ambang belok adaptif kecepatan, serta dukungan navigasi Organic Maps & OsmAnd.",
+    "Peningkatan keamanan auto-update dengan verifikasi checksum SHA-256 otomatis, signing APK V2+V3, dan perbaikan akurasi parser."
   ]
 }
