@@ -1,15 +1,15 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.13/BandNav-v1.0.13.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.13/BandNav-Pro-v1.0.13.apk",
-  "apkSha256": "de015274490e3a081b81dd1b5a2fb91264615f42fb95c046f09af8f3a9d148bc",
-  "proApkSha256": "977c4d6fe2e820801268d5445e6f23e2a087b94ef10efef3478c16671189bc6f",
-  "notes": "Penyegaran tampilan Material 3 di seluruh layar, pratinjau Live Mini-Map + cache offline lebih rapi, Quick Settings Tile, dukungan Organic Maps & OsmAnd, serta verifikasi SHA-256 auto-update.",
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.14/BandNav-v1.0.14.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.14/BandNav-Pro-v1.0.14.apk",
+  "apkSha256": "1f743168237c6c2fbb1347f29c21e96e8eca612196594988cfd67de6772c70e4",
+  "proApkSha256": "31571d57745a428ee82f6e7a0138ad2d08e4cecff2be48a420d7d554570cc3c5",
+  "notes": "Tab Jam khusus Huawei Band 11 (watchface Moto-HUD + getar SMS bebas layar panggilan nyangkut), mode kompatibilitas Mi Fitness + Xiaomi Watch S1/S3/S4, deteksi ikon Google Maps untuk semua pengguna, dan pratinjau peta notifikasi eksperimental.",
   "changelog": [
-    "Penyegaran tampilan Material 3 di seluruh layar (Beranda, Onboarding, Simulasi, Atur, Log) agar lebih lega, rapi, dan mudah dibaca saat berkendara.",
-    "Pratinjau Live Mini-Map (BandNav Ultra) makin rapi dengan pengaturan peta & cache offline terpadu, serta pondasi siap-sambung ke jam Amazfit & Huawei Watch.",
-    "Fitur baru Quick Settings Tile BandNav, indikator kesehatan layanan (DeviceHealth), ambang belok adaptif kecepatan, serta dukungan navigasi Organic Maps & OsmAnd.",
-    "Peningkatan keamanan auto-update dengan verifikasi checksum SHA-256 otomatis, signing APK V2+V3, dan perbaikan akurasi parser."
+    "Tab Jam khusus Huawei Band 11: navigasi watchface Moto-HUD berzona belok langsung di jam dengan getar SMS 2× bebas layar panggilan nyangkut.",
+    "Mode kompatibilitas Mi Fitness (anti-agregasi notifikasi & opsi CATEGORY_MESSAGE) serta preset baru Xiaomi Watch S1 / S1 Active / S3 / S4.",
+    "Deteksi belokan berbasis ikon Google Maps kini dibuka untuk semua pengguna (termasuk Gratis), plus perbaikan parser arah 'ke kiri/kanan' & peringatan jarak otomatis.",
+    "Opsi eksperimental pratinjau peta mini via notifikasi (BigPictureStyle) di menu Atur untuk Wear OS & jam pendukung."
   ]
 }
