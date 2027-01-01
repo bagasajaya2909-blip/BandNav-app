@@ -1,15 +1,15 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.14/BandNav-v1.0.14.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.14/BandNav-Pro-v1.0.14.apk",
-  "apkSha256": "1f743168237c6c2fbb1347f29c21e96e8eca612196594988cfd67de6772c70e4",
-  "proApkSha256": "31571d57745a428ee82f6e7a0138ad2d08e4cecff2be48a420d7d554570cc3c5",
-  "notes": "Tab Jam khusus Huawei Band 11 (watchface Moto-HUD + getar SMS bebas layar panggilan nyangkut), mode kompatibilitas Mi Fitness + Xiaomi Watch S1/S3/S4, deteksi ikon Google Maps untuk semua pengguna, dan pratinjau peta notifikasi eksperimental.",
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.15/BandNav-v1.0.15.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.15/BandNav-Pro-v1.0.15.apk",
+  "apkSha256": "4879a425fe3e3e87c146ae106f873da0d1d9db4ec8a269a39a0b8bd54cb91c1d",
+  "proApkSha256": "50cb18389de37958da37ac3df023ecdf24c1a2b7636eac83a26e9c39176f1ae7",
+  "notes": "Tab Jam khusus Huawei Band 11 (watchface Moto-HUD + getar SMS bebas layar panggilan nyangkut), mode kompatibilitas Mi Fitness + Xiaomi Watch S1/S3/S4, deteksi ikon Google Maps untuk semua pengguna, dan penyederhanaan tampilan Beranda & Atur.",
   "changelog": [
     "Tab Jam khusus Huawei Band 11: navigasi watchface Moto-HUD berzona belok langsung di jam dengan getar SMS 2× bebas layar panggilan nyangkut.",
     "Mode kompatibilitas Mi Fitness (anti-agregasi notifikasi & opsi CATEGORY_MESSAGE) serta preset baru Xiaomi Watch S1 / S1 Active / S3 / S4.",
     "Deteksi belokan berbasis ikon Google Maps kini dibuka untuk semua pengguna (termasuk Gratis), plus perbaikan parser arah 'ke kiri/kanan' & peringatan jarak otomatis.",
-    "Opsi eksperimental pratinjau peta mini via notifikasi (BigPictureStyle) di menu Atur untuk Wear OS & jam pendukung."
+    "Penyederhanaan tampilan Beranda & Atur agar lebih fokus dan bersih untuk pengguna Free & Pro."
   ]
 }
