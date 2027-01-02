@@ -1,15 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.16/BandNav-v1.0.16.apk",
-  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.16/BandNav-Pro-v1.0.16.apk",
-  "apkSha256": "669bb2c7497b2365cd6189777b63053187bc3a0ef28eb6526f515c0e405b6c78",
-  "proApkSha256": "48baa466b34c4a7dbf1c6c68210e5c3d52978142c317f61e36a3b6b6e79134a5",
-  "notes": "Pembayaran BandNav Pro via QRIS otomatis langsung di dalam aplikasi (tanpa login, aktif dalam hitungan detik + tombol Pulihkan Pro) dan Beta Mini-Map Xiaomi Band 9 / 10 khusus member Pro.",
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "apkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.17/BandNav-v1.0.17.apk",
+  "proApkUrl": "https://github.com/bagasajaya2909-blip/BandNav-app/releases/download/v1.0.17/BandNav-Pro-v1.0.17.apk",
+  "apkSha256": "eb1fefba80bd30ae5a352608794a0e6d3805d7150eae2d2eb2d9d545f1056281",
+  "proApkSha256": "dab48eeb528bcfd204743da2e4d062bf416300edf06a88d1fad380bf189fe338",
+  "notes": "Tenggang pemantauan pembayaran QRIS BandNav Pro diperpanjang 10 menit setelah waktu scan berakhir agar pembayaran yang telat terkonfirmasi tetap otomatis aktif.",
   "changelog": [
-    "Pembayaran BandNav Pro via QRIS otomatis langsung di dalam aplikasi (tanpa login, sekali bayar aktif otomatis dalam hitungan detik + tombol Pulihkan Pro).",
-    "Beta Mini-Map Xiaomi Band 9 / 10 (khusus member Pro): SDK Xiaomi Interconnect terpasang langsung, tombol simpan file .rpk di app, cek izin jam, tes kirim, dan lapor hasil ke WA.",
-    "Jalur cadangan Lynk.id, WhatsApp, dan input kode lisensi manual BNV2 tetap tersedia berdampingan.",
-    "Perbaikan kompatibilitas simpan QR untuk Android 9 serta penyempurnaan stabilitas koneksi navigasi."
+    "Tenggang pemantauan pembayaran QRIS BandNav Pro diperpanjang 10 menit setelah waktu scan berakhir agar pembayaran yang telat terkonfirmasi tetap otomatis aktif.",
+    "Pembayaran BandNav Pro via QRIS otomatis langsung di dalam aplikasi (tanpa login, sekali bayar aktif otomatis + tombol Pulihkan Pro).",
+    "Beta Mini-Map Xiaomi Band 9 / 10 khusus member Pro serta peningkatan stabilitas koneksi navigasi."
   ]
 }
